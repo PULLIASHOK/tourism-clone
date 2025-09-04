@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html>
+
+<head> </head>
+
+<body>
+  <style>
+    * body {
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+.nav-container {
+    height: 10vh;
+    width: 100vw;
+    background-size: cover;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.first-card {
+    display: flex;
+    flex-direction: row;
+}
+
+.country {
+    font-size: 18px;
+    font-weight: bold;
+    color: #bd5126;
+    font-family: "Roboto";
+    cursor: pointer;
+    outline: none;
+}
+
+.logo-style {
+    height: 50px;
+    width: 60px;
+    padding-top: 1px;
+}
+
+.para-details {
+    font-size: 18px;
+    font-weight: 500;
+    color: #000000;
+    font-family: "Roboto";
+    padding-left: 1.3rem;
+    cursor: pointer;
+    outline: none;
+    text-decoration: none;
+}
+
+.logo-style1 {
+    height: 25px;
+    width: 25px;
+    padding-top: 3px;
+    padding-left: 8px;
+    cursor: pointer;
+    outline: none;
+}
+
+.logo-style2 {
+    height: 45px;
+    width: 45px;
+    cursor: pointer;
+    outline: none;
+}
+
+@media (max-width:575px) {
+    .nav-container {
+        height: 5vh;
+        max-width: 100vw;
+    }
+
+    .country {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .logo-style {
+        height: 15px;
+        width: 20px;
+        padding-top: 1.5rem;
+    }
+
+    .para-details {
+        font-size: 6px;
+        padding-top: .1rem;
+    }
+
+    .logo-style1 {
+        height: 15px;
+        width: 15px;
+    }
+
+    .first-img {
+        height: 90vh;
+        min-width: 50vw;
+    }
+}
+
+@media (min-width:576px) and (max-width:767px) {
+    .nav-container {
+        height: 10vh;
+        min-width: 70vw;
+    }
+
+    .country {
+        font-size: 22px;
+        padding: 10px;
+    }
+
+    .logo-style {
+        height: 35px;
+        width: 30px;
+        padding-top: 2.0rem;
+    }
+
+    .para-details {
+        font-size: 16px;
+        padding-top: .1rem;
+    }
+
+    .logo-style1 {
+        height: 25px;
+        width: 25px;
+    }
+
+    .first-img {
+        height: 90vh;
+        min-width: 70vw;
+    }
+
+    .main-heading {
+        font-size: 20px;
+    }
+
+    .para-discription {
+        font-size: 30px;
+    }
+
+    .famous-img {
+        height: 22rem;
+        width: 30rem;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    .name {
+        font-size: 19px;
+        font-weight: bold;
+        color: #63635f;
+        font-family: "Roboto";
+        text-align: center;
+    }
+
+    
+}
+
+
+.first-img {
+    height: 90vh;
+    width: 100vw;
+    background-size: cover;
+}
+
+
+.second-card-container {
+    background-color: #ffffff;
+    min-height: 20vh;
+    width: 95vw;
+    box-shadow: 0px 10px 12px 0px #ffffff;
+    border: 2px solid #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-heading {
+    font-size: 40px;
+    font-weight: bold;
+    color: #000000;
+    font-family: "Fantasy";
+    text-align: center;
+    margin: 0px;
+    margin-top: 15px;
+}
+
+.para-discription {
+    font-size: 21px;
+    font-weight: 500;
+    color: #000000;
+    font-family: "Monaco";
+    margin: 0px;
+    
+    margin-top: 15px;
+    padding-left: 2rem;
+}
+
+.name {
+    font-size: 19px;
+    font-weight: bold;
+    color: #63635f;
+    font-family: "Roboto";
+    text-align: center;
+}
+
+.main-descri {
+    font-size: 15px;
+    font-weight: 500;
+    color: #595958;
+    font-family: "Roboto";
+    padding: 2rem;
+    margin: 0px;
+    width: 30rem;
+}
+
+.main-heading1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #000000;
+    font-family: "Fantasy";
+    max-width: 30rem;
+}
+
+.famous-img {
+    height: 22rem;
+    width: 30rem;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.camere-style {
+    height: 20px;
+    width: 20px;
+    margin-top: 10px;
+
+}
+
+.place-name {
+    font-size: 14px;
+    font-weight: normal;
+    color: #63635f;
+    font-family: "Roboto";
+    padding-left: 10px;
+    margin: 0px;
+}
+
+.visit-card {
+    min-height: 4rem;
+    width: 30rem;
+    background-color: #a9c1d9;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.visit-para {
+    font-size: 14px;
+    font-weight: bold;
+    color: #de8833;
+    font-family: "Roboto";
+    padding-left: 10px;
+}
+
+.visit-para1 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #000000;
+    font-family: "Roboto";
+    padding-left: 10px;
+}
+
+.more-details {
+    font-size: 16px;
+    font-weight: bold;
+    color: #63635f;
+    font-family: "Roboto";
+    padding-left: 10px;
+
+}
+
+.details-name {
+    font-size: 16px;
+    font-weight: normal;
+    color: #63635f;
+    font-family: "Roboto";
+    text-decoration: underline;
+    padding-left: 5px;
+    cursor: pointer;
+    outline: none;
+}
+
+.main-descri1 {
+    font-size: 15px;
+    font-weight: 500;
+    color: #595958;
+    font-family: "Roboto";
+    padding: 2rem;
+    margin: 0px;
+    width: 30rem;
+}
+.contact{
+    
+    text-align: center;
+    
+}
+.contact-head{
+    font-size: 28px;
+    font-weight: bold;
+    color: skyblue;
+    font-family: "Roboto";
+}
+.email-para{
+    font-size: 18px;
+    font-weight: 500;
+    color: black;
+    font-family: "Roboto";
+}
+.footer-section{
+    background-color:#a9c1d9 ;
+    text-align: center;
+    font-size: 19px;
+    font-weight: 500;
+    color: #ffffff;
+    font-family: "Roboto";
+    height: 40px;
+    padding: 7px;
+}
+  </style>
+    <nav class="nav-container">
+        <div class="first-card">
+            <p class="country">Australia</p>
+            <img src="https://skift.com/wp-content/uploads/2012/12/image4.jpg" alt="tourism_logo" class="logo-style" />
+        </div>
+        <div class="first-card">
+            <a href="#" class="para-details">Places to go</a>
+            <a href="#" class="para-details">Things to do</a>
+            <a href="#" class="para-details">Plan your trip</a>
+        </div>
+        <div class="first-card">
+            <img src="https://icons.veryicon.com/png/o/miscellaneous/icon-pack/heart-140.png" alt="favourites_logo" class="logo-style1" />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Search_Icon.svg/1200px-Search_Icon.svg.png" alt="search_logo" class="logo-style1" />
+        </div>
+    </nav>
+    <div>
+        <img src="https://a.travel-assets.com/findyours-php/viewfinder/images/res70/192000/192206-Newcastle.jpg" class="first-img" />
+    </div>
+    <div class="second-card-container">
+        <h1 class="main-heading">10 Australian destinations you simply can't miss </h1>
+        <p class="para-discription">As a first-time visitor to Australia, you'll be tempted to see it all – from our iconic cities to the outback wilderness. If you need to refine your agenda, here’s our list of the 10 most iconic places in Australia.</p>
+        <h1 class="name">By Natasha Dragun</h1>
+        <p class="main-descri">Australia is a vast country with no shortage of incredible destinations and experiences. Our eight states and territories stretch across an entire continent, so exploring them all in one trip isn’t always possible. Find out what destinations should be high on your bucket list with our list of iconic places you simply can’t miss.</p>
+        <h1 class="main-heading1">Cairns and Great Barrier Reef Region</h1>
+        <img src="https://www.emperordivers.com/wp-content/uploads/2024/06/Anemonefish.jpg" alt="anemon_with_clow_fish" class="famous-img" />
+        <div>
+            <img src="https://www.freeiconspng.com/thumbs/camera-icon/camera-icon-21.png" alt="camera_logo" class="camere-style" />
+            <span class="place-name">Anemone with clownfish, Frankland Islands, Queensland © Phil Warring</span>
+        </div>
+        <p class="main-descri1">Australia’s western capital is the gateway to some of the state’s most epic adventures – not least those involving food and wine. It’s a three-hour drive from Perth to the Margaret River region, one of the few places in the world where wine grows within metres of the beach. The vineyards here are known for their cabernet sauvignon grapes, but take it from us, all the wines grown here are exquisite. There’s also a myriad of craft breweries, acclaimed restaurants, luxury hotels, spectacular forests and plenty to keep the kids entertained.</p>
+        <div class="visit-card">
+            <p class="visit-para">When to visit:</p>
+            <p class="visit-para1">The best time to visit the Great Barrier Reef is between June and October, when the weather is just right. Though December to February brings the miracle of turtle hatching season.</p>
+        </div>
+        <p class="more-details">Read our<span class="details-name">Cairns travel guide</span></p>
+
+
+
+
+
+        <h1 class="main-heading1">Sydney</h1>
+        <img src="https://curlytales.com/wp-content/uploads/2025/08/Australia-tourism-India.jpg" alt="anemon_with_clow_fish" class="famous-img" />
+        <div>
+            <img src="https://www.freeiconspng.com/thumbs/camera-icon/camera-icon-21.png" alt="camera_logo" class="camere-style" />
+            <span class="place-name">Sydney Opera House, Sydney © Cultural Attractions of Australia</span>
+        </div>
+        <p class="main-descri1">Australia’s western capital is the gateway to some of the state’s most epic adventures – not least those involving food and wine. It’s a three-hour drive from Perth to the Margaret River region, one of the few places in the world where wine grows within metres of the beach. The vineyards here are known for their cabernet sauvignon grapes, but take it from us, all the wines grown here are exquisite. There’s also a myriad of craft breweries, acclaimed restaurants, luxury hotels, spectacular forests and plenty to keep the kids entertained.</p>
+        <div class="visit-card">
+            <p class="visit-para">When to visit:</p>
+            <p class="visit-para1">The best time to visit the Great Barrier Reef is between June and October, when the weather is just right. Though December to February brings the miracle of turtle hatching season.</p>
+        </div>
+        <p class="more-details">Read our<span class="details-name">Cairns travel guide</span></p>
+
+
+
+
+
+        <h1 class="main-heading1">Kangaroo Island</h1>
+        <img src="https://www.outlooktravelmag.com/media/south-australia-1-1643646349.profileImage.2x-jpg-webp.webp" alt="anemon_with_clow_fish" class="famous-img" />
+        <div>
+            <img src="https://www.freeiconspng.com/thumbs/camera-icon/camera-icon-21.png" alt="camera_logo" class="camere-style" />
+            <span class="place-name">Anemone with clownfish, Frankland Islands, Queensland © Phil Warring</span>
+        </div>
+        <p class="main-descri1">Australia’s western capital is the gateway to some of the state’s most epic adventures – not least those involving food and wine. It’s a three-hour drive from Perth to the Margaret River region, one of the few places in the world where wine grows within metres of the beach. The vineyards here are known for their cabernet sauvignon grapes, but take it from us, all the wines grown here are exquisite. There’s also a myriad of craft breweries, acclaimed restaurants, luxury hotels, spectacular forests and plenty to keep the kids entertained.</p>
+        <div class="visit-card">
+            <p class="visit-para">When to visit:</p>
+            <p class="visit-para1">The best time to visit the Great Barrier Reef is between June and October, when the weather is just right. Though December to February brings the miracle of turtle hatching season.</p>
+        </div>
+        <p class="more-details">Read our<span class="details-name">Cairns travel guide</span></p>
+
+
+
+
+
+        <h1 class="main-heading1">Uluru</h1>
+        <img src="https://www.travelandleisure.com/thmb/Xtg0QJCak2InjbtIPLFo5qCmJXM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/great-ocean-road-lorne-victoria-AUSSIESPOTS0121-1d25f2c18715419f814372597c6ceb52.jpg" alt="anemon_with_clow_fish" class="famous-img" />
+        <div>
+            <img src="https://www.freeiconspng.com/thumbs/camera-icon/camera-icon-21.png" alt="camera_logo" class="camere-style" />
+            <span class="place-name">Anemone with clownfish, Frankland Islands, Queensland © Phil Warring</span>
+        </div>
+        <p class="main-descri1">Australia’s western capital is the gateway to some of the state’s most epic adventures – not least those involving food and wine. It’s a three-hour drive from Perth to the Margaret River region, one of the few places in the world where wine grows within metres of the beach. The vineyards here are known for their cabernet sauvignon grapes, but take it from us, all the wines grown here are exquisite. There’s also a myriad of craft breweries, acclaimed restaurants, luxury hotels, spectacular forests and plenty to keep the kids entertained.</p>
+        <div class="visit-card">
+            <p class="visit-para">When to visit:</p>
+            <p class="visit-para1">The best time to visit the Great Barrier Reef is between June and October, when the weather is just right. Though December to February brings the miracle of turtle hatching season.</p>
+        </div>
+        <p class="more-details">Read our<span class="details-name">Cairns travel guide</span></p>
+
+
+
+
+
+        <h1 class="main-heading1">Byron Bay</h1>
+        <img src="https://www.cuddlynest.com/blog/wp-content/uploads/2021/01/air-balloon-sydney-bay-australia.jpg" alt="anemon_with_clow_fish" class="famous-img" />
+        <div>
+            <img src="https://www.freeiconspng.com/thumbs/camera-icon/camera-icon-21.png" alt="camera_logo" class="camere-style" />
+            <span class="place-name">Anemone with clownfish, Frankland Islands, Queensland © Phil Warring</span>
+        </div>
+        <p class="main-descri1">Australia’s western capital is the gateway to some of the state’s most epic adventures – not least those involving food and wine. It’s a three-hour drive from Perth to the Margaret River region, one of the few places in the world where wine grows within metres of the beach. The vineyards here are known for their cabernet sauvignon grapes, but take it from us, all the wines grown here are exquisite. There’s also a myriad of craft breweries, acclaimed restaurants, luxury hotels, spectacular forests and plenty to keep the kids entertained.</p>
+        <div class="visit-card">
+            <p class="visit-para">When to visit:</p>
+            <p class="visit-para1">The best time to visit the Great Barrier Reef is between June and October, when the weather is just right. Though December to February brings the miracle of turtle hatching season.</p>
+        </div>
+        <p class="more-details">Read our<span class="details-name">Cairns travel guide</span></p>
+
+
+
+
+        <h1 class="main-heading1">Gold Coast</h1>
+        <img src="https://content.api.news/v3/images/bin/0f29d0eef99a8d1c33593272608ed2b4" alt="anemon_with_clow_fish" class="famous-img" />
+        <div>
+            <img src="https://www.freeiconspng.com/thumbs/camera-icon/camera-icon-21.png" alt="camera_logo" class="camere-style" />
+            <span class="place-name">Anemone with clownfish, Frankland Islands, Queensland © Phil Warring</span>
+        </div>
+        <p class="main-descri1">Australia’s western capital is the gateway to some of the state’s most epic adventures – not least those involving food and wine. It’s a three-hour drive from Perth to the Margaret River region, one of the few places in the world where wine grows within metres of the beach. The vineyards here are known for their cabernet sauvignon grapes, but take it from us, all the wines grown here are exquisite. There’s also a myriad of craft breweries, acclaimed restaurants, luxury hotels, spectacular forests and plenty to keep the kids entertained.</p>
+        <div class="visit-card">
+            <p class="visit-para">When to visit:</p>
+            <p class="visit-para1">The best time to visit the Great Barrier Reef is between June and October, when the weather is just right. Though December to February brings the miracle of turtle hatching season.</p>
+        </div>
+
+        <p class="more-details">Read our<span class="details-name">Cairns travel guide</span></p>
+
+
+
+
+
+
+        <h1 class="main-heading1">Hobart</h1>
+        <img src="https://images.travelandleisureasia.com/wp-content/uploads/sites/3/2024/01/24200802/melbourne.jpg" alt="anemon_with_clow_fish" class="famous-img" />
+        <div>
+            <img src="https://www.freeiconspng.com/thumbs/camera-icon/camera-icon-21.png" alt="camera_logo" class="camere-style" />
+            <span class="place-name">Anemone with clownfish, Frankland Islands, Queensland © Phil Warring</span>
+        </div>
+        <p class="main-descri1">Australia’s western capital is the gateway to some of the state’s most epic adventures – not least those involving food and wine. It’s a three-hour drive from Perth to the Margaret River region, one of the few places in the world where wine grows within metres of the beach. The vineyards here are known for their cabernet sauvignon grapes, but take it from us, all the wines grown here are exquisite. There’s also a myriad of craft breweries, acclaimed restaurants, luxury hotels, spectacular forests and plenty to keep the kids entertained.</p>
+        <div class="visit-card">
+            <p class="visit-para">When to visit:</p>
+            <p class="visit-para1">The best time to visit the Great Barrier Reef is between June and October, when the weather is just right. Though December to February brings the miracle of turtle hatching season.</p>
+        </div>
+        <p class="more-details">Read our<span class="details-name">Cairns travel guide</span></p>
+
+
+
+
+
+        <h1 class="main-heading1">Kakadu</h1>
+        <img src="https://content.api.news/v3/images/bin/5b867af69b76872e860076b8b68dc8d2" alt="anemon_with_clow_fish" class="famous-img" />
+        <div>
+            <img src="https://www.freeiconspng.com/thumbs/camera-icon/camera-icon-21.png" alt="camera_logo" class="camere-style" />
+            <span class="place-name">Anemone with clownfish, Frankland Islands, Queensland © Phil Warring</span>
+        </div>
+        <p class="main-descri1">Australia’s western capital is the gateway to some of the state’s most epic adventures – not least those involving food and wine. It’s a three-hour drive from Perth to the Margaret River region, one of the few places in the world where wine grows within metres of the beach. The vineyards here are known for their cabernet sauvignon grapes, but take it from us, all the wines grown here are exquisite. There’s also a myriad of craft breweries, acclaimed restaurants, luxury hotels, spectacular forests and plenty to keep the kids entertained.</p>
+        <div class="visit-card">
+            <p class="visit-para">When to visit:</p>
+            <p class="visit-para1">The best time to visit the Great Barrier Reef is between June and October, when the weather is just right. Though December to February brings the miracle of turtle hatching season.</p>
+        </div>
+        <p class="more-details">Read our<span class="details-name">Cairns travel guide</span></p>
+
+
+
+
+
+        <h1 class="main-heading1">Perth and Margaret River</h1>
+        <img src="https://alchetron.com/cdn/black-spur-2bea373f-d3c1-4885-afb6-e7ff35c0656-resize-750.jpeg" alt="anemon_with_clow_fish" class="famous-img" />
+        <div>
+            <img src="https://www.freeiconspng.com/thumbs/camera-icon/camera-icon-21.png" alt="camera_logo" class="camere-style" />
+            <span class="place-name">Anemone with clownfish, Frankland Islands, Queensland © Phil Warring</span>
+        </div>
+        <p class="main-descri1">Australia’s western capital is the gateway to some of the state’s most epic adventures – not least those involving food and wine. It’s a three-hour drive from Perth to the Margaret River region, one of the few places in the world where wine grows within metres of the beach. The vineyards here are known for their cabernet sauvignon grapes, but take it from us, all the wines grown here are exquisite. There’s also a myriad of craft breweries, acclaimed restaurants, luxury hotels, spectacular forests and plenty to keep the kids entertained.</p>
+        <div class="visit-card">
+            <p class="visit-para">When to visit:</p>
+            <p class="visit-para1">The best time to visit Perth and Margaret River is between September and November, when the region is blanketed in native wildflowers. From January to March, the city comes alive with festivals galore, including Perth Festival and Sculpture by the Sea.</p>
+        </div>
+        <p class="more-details">Read our<span class="details-name">Cairns travel guide</span></p>
+    </div>
+    <section class="contact">
+        <h2 class="contact-head">Contact Us</h2>
+        <p class="email-para">Email: explore@australiatourism.com</p>
+        <p class="email-para">Phone: 7791920093</p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <p>&copy; 2025 Australia Tourism. All Rights Reserved.</p>
+    </footer>
+</body>
+
+</html>
